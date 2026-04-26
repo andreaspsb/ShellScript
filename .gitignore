@@ -1,0 +1,14 @@
+# Arquivos temporários do editor
+*.swp
+*.swo
+*~
+
+# Jupyter / bash_kernel
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs gerados pelos scripts
+*.log
